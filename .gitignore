@@ -1,0 +1,17 @@
+*.xex
+*.xexp
+*.xds
+*.carbin
+*.slt
+*.zip
+*.7z
+*.rar
+*.iso
+*.tga
+*.psd
+*.fxobj
+*.orig
+media/
+media_backup/
+tu*
+__pycache__/
